@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduManage | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">imran<span>Manage</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="students.html">Students</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="page-banner">
+        <span class="eyebrow">WE ARE HERE TO HELP</span>
+        <h1>Contact Us</h1>
+        <p>Have a question? We would be happy to hear from you.</p>
+    </section>
+
+    <section class="contact-grid">
+
+        <div class="content-card">
+            <span class="eyebrow">GET IN TOUCH</span>
+            <h2>Contact Information</h2>
+            <p>Reach us using the information below.</p>
+
+            <div class="contact-item">
+                <span>📧</span>
+                <div>
+                    <h3>Email</h3>
+                    <p>info@edumanage.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📞</span>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+254 700 000 000</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📍</span>
+                <div>
+                    <h3>Location</h3>
+                    <p>Kenya</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>🕒</span>
+                <div>
+                    <h3>Working Hours</h3>
+                    <p>Monday - Friday</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-card">
+            <span class="eyebrow">SEND A MESSAGE</span>
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName"
+                        placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Your Email</label>
+                    <input type="email" id="contactEmail"
+                        placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactMessage">Your Message</label>
+                    <textarea id="contactMessage" rows="5"
+                        placeholder="Write your message..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Send Message →</button>
+
+                <p id="contactFeedback" class="feedback" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 EduManage Student Management System.</p>
+    <p>Designed for smarter student administration.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

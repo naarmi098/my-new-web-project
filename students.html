@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduManage | Students</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">imran<span>Manage</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="students.html" class="active">Students</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="page-banner">
+        <span class="eyebrow">STUDENT ADMINISTRATION</span>
+        <h1>Manage Students</h1>
+        <p>Register, search, update and manage student records.</p>
+    </section>
+
+    <section class="content-card">
+        <div class="section-heading">
+            <div>
+                <h2 id="formTitle">Register New Student</h2>
+                <p>Enter the student's information below.</p>
+            </div>
+        </div>
+
+        <form id="studentForm">
+
+            <input type="hidden" id="studentId">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="regNumber">Registration Number</label>
+                    <input type="text" id="regNumber"
+                        placeholder="e.g. EDU001" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentEmail">Email Address</label>
+                    <input type="email" id="studentEmail"
+                        placeholder="student@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentCourse">Course</label>
+                    <select id="studentCourse" required>
+                        <option value="">Select Course</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Information Technology">Information Technology</option>
+                        <option value="Business Management">Business Management</option>
+                        <option value="Software Engineering">Software Engineering</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentGender">Gender</label>
+                    <select id="studentGender" required>
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentStatus">Status</label>
+                    <select id="studentStatus" required>
+                        <option value="Active">Active</option>
+                        <option value="Inactive">Inactive</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="btn" id="saveButton">
+                    + Register Student
+                </button>
+
+                <button type="button" class="btn btn-secondary"
+                    id="cancelEdit" hidden>
+                    Cancel
+                </button>
+            </div>
+
+        </form>
+    </section>
+
+    <section class="content-card">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">STUDENT DATABASE</span>
+                <h2>Registered Students</h2>
+                <p>View and manage all registered students.</p>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="search" id="searchStudent"
+                placeholder="Search by name, registration number or course...">
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Reg. Number</th>
+                        <th>Student Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Gender</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                    <!-- JavaScript displays student records here -->
+                </tbody>
+            </table>
+        </div>
+
+        <p id="studentCount" class="table-info">0 students found</p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 EduManage Student Management System.</p>
+    <p>Designed for smarter student administration.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
